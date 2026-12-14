@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- 🔭 I’m currently engaged in personal, self-initiated projects..
+- 🔭 I am building self-initiated products..
 - 🥷 I enjoy both cooking and solving problems.
 - 🤎 Ruby has remain my primary language to solve problem, but I am open to any tech-stack.
 - 💬 Ask me about "How to cook food?".
